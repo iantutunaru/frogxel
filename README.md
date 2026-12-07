@@ -40,9 +40,6 @@ Lat Aung. We put a 3D cat and rat on the 2D lanes. That version is the code on `
 I wrote my code without AI tools. The logo was made with ChatGPT. In 2026 an AI coding agent drafted this page
 and took some third-party files out of the repo's history.
 
-Frogxel, a couch party brawler for the browser from 2026, is a different game. It is at
-[iantutunaru.itch.io/frogxel](https://iantutunaru.itch.io/frogxel).
-
 ## What is in it
 
 In the 2024 game:
