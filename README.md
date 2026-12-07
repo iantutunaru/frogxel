@@ -30,15 +30,16 @@ player needs a gamepad)
   <img src="docs/shot-6-two-gates.png" width="216" alt="A round for one player. The score is 1310 and two of the five gates are taken.">
 </p>
 
-I am Ianis Tutunaru. I started Frogxel in 2023 and published it in April 2024, and that game is the one the play
-link opens. I built it on the code of [Zigurous's Frogger tutorial](https://github.com/zigurous/unity-frogger-tutorial):
-122 of its 417 lines of code are still the tutorial's. I added the rest, and
-[What I wrote](#what-i-wrote) lists it. In December 2025 three friends joined me for a Christmas sprint: Ivan
-Tutunaru, Gleb Nazarov and Lut Lat Aung. We reworked the game in Unity 6.3 with a 3D cat and rat on the 2D
-lanes. That version is the code on `main`, and it is not finished. The sprites come from Pixel Dungeon and the
-tutorial, and the logo was made with ChatGPT. No AI tool wrote any of the 2024 game's code, nor my part of the
-2025 rework. I do not know whether the others used one. In December 2026 an AI coding agent took the player's Mixamo files, which also held the cat and rat
-models, and two winter sprite packs out of the repo's history. It also drafted this page, and I checked it.
+I started Frogxel in 2023 and published it in April 2024. The play link opens that version. I built it on
+[Zigurous's Frogger tutorial](https://github.com/zigurous/unity-frogger-tutorial): 122 of its 417 lines of code are
+still the tutorial's, and [What I wrote](#what-i-wrote) lists the rest.
+
+In December 2025 three friends joined me for a two-week rework in Unity 6.3: Ivan Tutunaru, Gleb Nazarov and Lut
+Lat Aung. We put a 3D cat and rat on the 2D lanes. That version is the code on `main`, and we did not finish it.
+
+The sprites come from Pixel Dungeon and the tutorial, and the logo was made with ChatGPT. I wrote my code without
+AI tools. In 2026 an AI coding agent removed some third-party files from the repo's history and drafted this page,
+and I checked it.
 
 Frogxel, a couch party brawler for the browser from 2026, is a different game. It is at
 [iantutunaru.itch.io/frogxel](https://iantutunaru.itch.io/frogxel).
