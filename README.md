@@ -20,7 +20,7 @@ player needs a gamepad)
 </p>
 
 <p align="center">
-  up to <b>4</b> players · <b>2</b> versions, 2024 and 2025 · team of <b>4</b> on the second · <b>871</b> of its 1,975 lines of C# mine
+  up to <b>4</b> players · <b>120</b>-second rounds · <b>2</b> versions, 2024 and 2025 · team of <b>4</b> in 2025
 </p>
 
 <p align="center">
@@ -30,16 +30,15 @@ player needs a gamepad)
   <img src="docs/shot-6-two-gates.png" width="216" alt="A round for one player. The score is 1310 and two of the five gates are taken.">
 </p>
 
-I started Frogxel in 2023 and published it in April 2024. The play link opens that version. I built it on
-[Zigurous's Frogger tutorial](https://github.com/zigurous/unity-frogger-tutorial): 122 of its 417 lines of code are
-still the tutorial's, and [What I wrote](#what-i-wrote) lists the rest.
+I started Frogxel in 2023 on [Zigurous's Frogger tutorial](https://github.com/zigurous/unity-frogger-tutorial)
+and published it in April 2024. The play link opens that version, and [What I wrote](#what-i-wrote) says which
+parts of it are mine.
 
 In December 2025 three friends joined me for a two-week rework in Unity 6.3: Ivan Tutunaru, Gleb Nazarov and Lut
 Lat Aung. We put a 3D cat and rat on the 2D lanes. That version is the code on `main`, and we did not finish it.
 
-The sprites come from Pixel Dungeon and the tutorial, and the logo was made with ChatGPT. I wrote my code without
-AI tools. In 2026 an AI coding agent removed some third-party files from the repo's history and drafted this page,
-and I checked it.
+I wrote my code without AI tools. The logo was made with ChatGPT. In 2026 an AI coding agent drafted this page
+and took some third-party files out of the repo's history.
 
 Frogxel, a couch party brawler for the browser from 2026, is a different game. It is at
 [iantutunaru.itch.io/frogxel](https://iantutunaru.itch.io/frogxel).
@@ -190,8 +189,8 @@ Everything else:
 - **Rats, monsters, piranhas, tiles and water:** from [Pixel Dungeon](https://github.com/watabou/pixel-dungeon)
   by watabou, under the [GPL-3.0](https://github.com/watabou/pixel-dungeon/blob/master/LICENSE.txt).
 - **Logo:** made with ChatGPT in 2024.
-- **Font:** Bit5x3 by Matt LaGrandeur, under the SIL Open Font License, as his
-  [page](https://mattlag.com/bitfonts/) says.
+- **Font:** Bit5x3 by Matt LaGrandeur, under the SIL Open Font License
+  ([his page](https://mattlag.com/bitfonts/)).
 - **The player's rig and animations:** from Adobe's [Mixamo](https://www.mixamo.com). The files, which also hold
   the models, are not in this repo.
 - **Winter sprites in the rework:** [Ed's Pixel Winter Pack](https://the-great-and-almighty-ed.itch.io/winter-rpg-pack)
